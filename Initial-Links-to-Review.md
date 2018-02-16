@@ -1,4 +1,4 @@
-### Initial Links to Review
+### Links
 
 * https://www.youtube.com/watch?v=mDPNRy4ijkg 
 * https://www.youtube.com/watch?v=FyKYBei9D08
